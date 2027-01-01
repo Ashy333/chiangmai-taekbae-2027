@@ -667,7 +667,7 @@ $('#reply').onclick = async () => {
 };
 $('#again').onclick = () => location.reload();
 // 주소 끝이 #letter 면 게임 없이 편지부터
-if (location.hash === '#letter') {
+if (location.hash === '#letter' || new URLSearchParams(location.search).has('letter')) {
   go('s4'); $('#lateReceipt').hidden = true; $('#again').textContent = '택배 게임도 해보기';
   $('#again').onclick = () => { history.replaceState(null, '', location.pathname); location.reload(); };
 }
