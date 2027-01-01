@@ -17,7 +17,7 @@ const CARD = {
   photos: ["img/photo1.jpg", "img/photo2.jpg"],
   video: "img/fireworks.mp4", poster: "img/fireworks.jpg",
   coverTitle: "치앙마이에서\n온 편지",
-  photo2Text: "걷다가 문득\n생각났어요",
+  photo2Text: "잘 지내시죠?",
   letter: `안녕하세요, 치앙마이에서 인사드려요!
 작년엔 캐나다에서 인사드렸는데,
 올해는 동남아에 있네요 :)
@@ -193,6 +193,9 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .note{background:#fffaf0;color:#2c2230;border-radius:12px;padding:30px 18px;text-align:left;font-family:"Gowun Dodum","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:clamp(16.5px,4.7vw,18.5px);line-height:1.85;word-break:keep-all}
 .note span{display:block;white-space:pre-line}.note small{display:block;text-align:right;font-size:18px;margin-top:20px}
 .hny{top:8%;font-size:clamp(44px,14vw,60px);line-height:1.05;transform:rotate(-4deg)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pair img,.snap{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:10px;image-rendering:auto}
+.snap.wide{aspect-ratio:4/3}
 .slot{position:absolute;left:10px;bottom:8px;font:14px sans-serif;background:#000a;padding:3px 8px}
 #copied{white-space:pre-line;min-height:1.5em}
 /* 화면 크기에 맞추기 */
@@ -282,6 +285,9 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
       </svg>
       <div class="hand t2" id="cap"></div>
     </div>
+    <div class="pair"><img src="img/photo4.jpg" alt="카페 앞 산타 인형"><img src="img/photo5.jpg" alt="SAWASDEEKA 2027 전광판"></div>
+    <img class="snap" src="img/photo3.jpg" alt="치앙마이에서 작업하는 모습">
+    <img class="snap wide" src="img/photo6.jpg" alt="새해 전야의 치앙마이 거리">
     <div class="ph" id="p3"><div class="hand hny">Happy
 New Year</div></div>
     <div class="note"><span id="letter"></span><small id="sign"></small></div>
