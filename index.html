@@ -666,6 +666,12 @@ $('#reply').onclick = async () => {
   catch { $('#copied').textContent = '아래 글을 길게 눌러 복사해 주세요.\n' + text; }
 };
 $('#again').onclick = () => location.reload();
+// 주소 끝이 #letter 면 게임 없이 편지부터
+if (location.hash === '#letter') {
+  go('s4'); $('#lateReceipt').hidden = true; $('#again').textContent = '택배 게임도 해보기';
+  $('#again').onclick = () => { history.replaceState(null, '', location.pathname); location.reload(); };
+}
+addEventListener('hashchange', () => location.reload());
 fit(); addEventListener('resize', () => { fit(); if ($('#s2').classList.contains('on') && !ended) layout(); });
 </script>
 </body>
